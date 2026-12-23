@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Poen of Pech</title>
+    <meta
+      name="description"
+      content="Poen of Pech: een gratis 3D-gameshow voor de feestdagen. Twee teams, elf minigames, een stelende rat en je telefoon als afstandsbediening."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#c21c54" />
+    <meta property="og:title" content="Poen of Pech" />
+    <meta property="og:description" content="Een gratis 3D-gameshow voor de feestdagen. Gemaakt door SharpClicks." />
+    <meta property="og:image" content="https://jesse-sharpclicks.github.io/poen-of-pech/schermen/voorbeeld.jpg" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23cf7f12'/%3E%3Ccircle cx='16' cy='15' r='13' fill='%23ffd257'/%3E%3Cpath d='M12 8h6a5 5 0 0 1 0 10h-2v5h-4zm4 3.5v3h1.5a1.5 1.5 0 0 0 0-3z' fill='%23b8123f'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="onderdelen/stijl.css" />
+  </head>
+  <body>
+    <canvas id="wereld"></canvas>
+    <div id="ui">
+      <section class="team rood" id="t0">
+        <div class="naam"></div>
+        <div class="geld">
+          <span class="zak"><small>op zak</small><b>0</b></span
+          ><span class="kluis"><small>kluis</small><b>0</b></span
+          ><span class="slok"><small>slokken</small><b>0</b></span>
+        </div>
+        <div class="badge"></div>
+      </section>
+      <div id="ronde"></div>
+      <section class="team blauw" id="t1">
+        <div class="naam"></div>
+        <div class="geld">
+          <span class="zak"><small>op zak</small><b>0</b></span
+          ><span class="kluis"><small>kluis</small><b>0</b></span
+          ><span class="slok"><small>slokken</small><b>0</b></span>
+        </div>
+        <div class="badge"></div>
+      </section>
+      <div id="klok"></div>
+      <div id="midden"></div>
+      <div id="hint"></div>
+      <div id="kaart"></div>
+      <div id="ballon" aria-live="polite">
+        <span class="wie"></span>
+        <p></p>
+        <em>spatie</em>
+      </div>
+      <div id="keuze"></div>
+      <div id="invoer"></div>
+      <div id="proost"></div>
+      <div id="groot" aria-live="polite"></div>
+      <button id="overslaan" class="knop">Uitleg overslaan</button>
+      <button id="menuknop" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+    <div id="wissel"></div>
+    <main id="begin" hidden></main>
+    <aside id="lobby" hidden></aside>
+    <div id="paneel" hidden></div>
+    <div id="laden"><b>Poen of Pech</b><span>Het vet wordt opgewarmd</span></div>
+    <script src="onderdelen/sharpclicks.js"></script>
+    <script src="onderdelen/inhoud.js"></script>
+    <script src="onderdelen/stem.js"></script>
+    <script src="onderdelen/three.min.js"></script>
+    <script src="onderdelen/kern3d.js"></script>
+    <script src="onderdelen/geluid.js"></script>
+    <script src="onderdelen/poppen.js"></script>
+    <script src="onderdelen/stad.js"></script>
+    <script src="onderdelen/theater.js"></script>
+    <script src="onderdelen/spellen.js"></script>
+    <script src="onderdelen/scherm.js"></script>
+    <script src="onderdelen/qr.js"></script>
+    <script src="onderdelen/tel.js"></script>
+    <script src="onderdelen/spel.js"></script>
+    <script src="onderdelen/begin.js"></script>
+  </body>
+</html>

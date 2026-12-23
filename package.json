@@ -1,0 +1,17 @@
+{
+  "name": "poen-of-pech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D-gameshow voor de feestdagen, met je telefoon als afstandsbediening",
+  "type": "module",
+  "license": "SEE LICENSE IN licenties/LEESMIJ.md",
+  "homepage": "https://sharpclicks.nl",
+  "author": "SharpClicks (https://sharpclicks.nl)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "muziek": "node gereedschap/muziek.mjs"
+  }
+}
