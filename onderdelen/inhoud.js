@@ -5,7 +5,7 @@
    ook in het spel zelf via Beheer, Kaartjes. */
 window.INHOUD = {
   LIJNEN: {
-    intro1: 'Goedenavond! Welkom bij Poen of Pech, de enige gameshow waar je rijk wordt, of dorst krijgt.',
+    intro1: 'Goedenavond! Welkom bij Poen of Pech, de enige spelshow waar je poen krijgt, of met een kater naar huis gaat.',
     intro2: 'Ik ben Ollie Bol. Vers uit het vet, met een laagje poedersuiker. En dit is mijn stadje.',
     intro3:
       'Twee teams gooien om de beurt met de dobbelsteen en lopen hun rondje. Op elk vakje gebeurt iets. Soms poen. Vaak pech.',

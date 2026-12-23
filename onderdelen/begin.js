@@ -18,6 +18,12 @@
     '<p class="maker">Gemaakt door <a href="https://sharpclicks.nl" target="_blank" rel="noopener" aria-label="SharpClicks">' +
     P.WOORDMERK +
     '</a></p>';
+  /* op de website doen telefoons niet mee, dan wijzen we naar de download */
+  const online = location.protocol === 'https:',
+    HULP = 'https://github.com/Jesse-sharpclicks/poen-of-pech#spelen';
+  const hulp = online
+    ? `<a class="knop hulp" href="${HULP}" target="_blank" rel="noopener"><span>Speel met je telefoons<small>gratis te downloaden</small></span></a>`
+    : '';
   const logo = '<h1 class="logo"><span>Poen</span><i>of</i><span>Pech</span></h1>';
   const bouwWereld = async () => {
     if (gebouwd) return;
@@ -64,7 +70,7 @@
       P.namenAnders();
     }
     B.hidden = false;
-    B.innerHTML = `${logo}<p class="onder"></p><p class="tegen"></p><nav>${oud ? '<button class="knop goud groot" data-a="verder"><span>Verder spelen<small>ronde ' + Math.min(oud.ronde, oud.rondes) + ' van ' + oud.rondes + '</small></span></button><button class="knop" data-a="start"><span>Nieuwe show</span></button>' : '<button class="knop goud groot" data-a="start"><span>Start de show</span></button>'}<button class="knop" data-a="los"><span>Los spel</span></button><button class="knop" data-a="inst"><span>Beheer</span></button><button class="knop" data-a="rol"><span>Geheime rol</span></button><button class="knop" data-a="vol"><span>Volledig scherm</span></button></nav>${P.MAKER}`;
+    B.innerHTML = `${logo}<p class="onder"></p><p class="tegen"></p><nav>${oud ? '<button class="knop goud groot" data-a="verder"><span>Verder spelen<small>ronde ' + Math.min(oud.ronde, oud.rondes) + ' van ' + oud.rondes + '</small></span></button><button class="knop" data-a="start"><span>Nieuwe show</span></button>' : '<button class="knop goud groot" data-a="start"><span>Start de show</span></button>'}<button class="knop" data-a="los"><span>Los spel</span></button><button class="knop" data-a="inst"><span>Beheer</span></button><button class="knop" data-a="rol"><span>Geheime rol</span></button><button class="knop" data-a="vol"><span>Volledig scherm</span></button></nav>${hulp}${P.MAKER}`;
     P.toonNamen();
   };
   /* namen op het beginscherm, en in het beheer als dat openstaat */
@@ -425,6 +431,10 @@
   const poort = () => {
     document.body.classList.add('telefoon');
     B.hidden = false;
+    if (online) {
+      B.innerHTML = `<div class="rol">${logo}<p>Een gratis 3D-gameshow voor de feestdagen. Je speelt hem op een laptop aan de tv, met je telefoons als afstandsbediening.</p><a class="knop goud groot" href="${HULP}"><span>Zo speel je het</span></a><button class="knop" data-a="spel"><span>Alvast rondkijken</span></button><button class="knop" data-a="rol"><span>Geheime rol</span></button>${P.MAKER}</div>`;
+      return;
+    }
     B.innerHTML = `<div class="rol">${logo}<p>De show zelf speel je op een laptop met tv. Op je telefoon bekijk je hier alleen je geheime rol.</p><button class="knop goud groot" data-a="rol"><span>Geheime rol</span></button><button class="knop" data-a="spel"><span>Toch de show openen</span></button>${P.MAKER}</div>`;
   };
   const spelOpenen = async () => {

@@ -4,6 +4,8 @@ Een gratis 3D-gameshow voor de feestdagen, half bordspel, half tv-show. Je speel
 
 *Free Dutch 3D party game that runs in your browser. Phones act as controllers over your own wifi. No accounts, no installs besides Node.js, no dependencies.*
 
+**Eerst even kijken?** Open [het spel in je browser](https://jesse-sharpclicks.github.io/poen-of-pech/) op een laptop. Daar speel je met toetsenbord en muis. Wil je met telefoons spelen, volg dan de stappen bij [Spelen](#spelen).
+
 ![Het beginscherm van Poen of Pech](schermen/begin.jpg)
 
 ## Wat is het?

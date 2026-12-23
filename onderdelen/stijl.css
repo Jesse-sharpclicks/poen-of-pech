@@ -1687,6 +1687,17 @@ body:has(#ballon.zien) #hint {
   color: #c21c54;
 }
 
+/* alleen op de website: link naar de download, op de plek van de scancode */
+a.knop {
+  color: var(--inkt);
+  text-decoration: none;
+}
+.hulp {
+  position: fixed;
+  top: calc(var(--u) * 3);
+  right: calc(var(--u) * 4);
+}
+
 /* gemaakt door SharpClicks */
 .maker {
   display: flex;
